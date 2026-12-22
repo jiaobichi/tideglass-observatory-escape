@@ -1,0 +1,15 @@
+/* The Tideglass Observatory: page shell. The room itself is drawn on the canvas. */
+html, body {
+  margin: 0; height: 100%; overflow: hidden;
+  background: radial-gradient(120% 120% at 50% 20%, #16283d 0%, #0a1420 55%, #050b13 100%);
+}
+#stage { position: fixed; inset: 0; display: grid; place-items: center; }
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block; cursor: pointer; outline: none;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .65), 0 0 0 1px rgba(214, 178, 106, .25);
+}
+#game:focus-visible { box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 3px #d6b26a; }
+/* Read aloud, never shown: the message line screen readers announce. */
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
